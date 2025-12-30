@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy Draw</title>
+    <link rel="shortcut icon" href="assets/tabicon.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+        <div class="header">
+        <button id="hamburger"> &#9776;</button>
+        <div style="font-size: 50px; " >Easy Draw </div>
+        </div>
+
+      <div class="toolbar">
+        <div>
+          <label> Color: </label>
+          <input type="color" id="colorPicker" value="#000000" />
+        </div>
+        <div>
+          <label> Brush Size: </label>
+          <input type="range" id="brushSize" min="1" max="50" value="3" />
+        </div>
+        <div>
+          <button id="eraser">Eraser</button>
+        </div>
+        <div>
+          <button id="Save">Save</button>
+        </div>
+        <div>
+          <button id="clearBtn">Clear</button>
+        </div>
+      </div>
+
+      <canvas id="canvas" height="600" width="800"></canvas>
+      
+      <style>
+        @import url("https://fonts.googleapis.com/css2?family=Jersey+15&display=swap");
+      </style>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+
+body {
+  background-color: rgb(255, 209, 216);
+  color:rgb(144, 0, 24);
+  display: flex;
+  font-family: "Jersey 15", sans-serif;
+  font-style: normal;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.container{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+}
+canvas {
+  background-color: white;
+  border: 2px solid rgb(191, 8, 39);
+  box-shadow: 0 0 20px rgb(248, 80, 108);
+  cursor: crosshair;
+  flex: 1;
+}
+#hamburger{
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+.toolbar {
+  position: absolute;
+  background-color: white;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  left: 30px;
+  gap:10px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgb(248, 80, 108);
+  border: 2px solid rgb(191, 8, 39);
+}
+.toolbar div{
+   padding: 20px;
+   font-size: 2rem;
+   cursor: pointer;
+}
+button {
+  font-family: "Jersey 15", sans-serif;
+  font-style: normal;
+  font-size: 2rem;
+  color:rgb(144, 0, 24);
+  padding: 5px 10px;
+  background-color: rgb(255, 223, 228);
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgb(248, 80, 108);
+}
+button:hover{
+  background-color: rgb(255, 170, 184);
+}
+
+/*responsiveness*/
+@media (max-width: 1024px) and (min-width: 601px){
+  body{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 20px;
+  }
+  .toolbar{
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+  }
+  canvas {
+    width: 90%;
+    height: 100%;
+  }
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px){
+  body{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 20px;
+    min-height: 100vh;
+  }
+  .container{
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+  .toolbar{
+    display:none;
+    flex-direction: column;
+    gap: 8px;
+    transition: all 0.3s ease;
+  }
+  canvas{
+    width: 90%;
+    height: 100%;
+  }
+  #hamburger {
+    display: block;
+  }
+}
